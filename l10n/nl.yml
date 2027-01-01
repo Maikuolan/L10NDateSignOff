@@ -1,23 +1,23 @@
 ##\
 # This file is a part of the Maikuolan\L10NDateSignOff package by Caleb M (Maikuolan).
 #
-# This file: Dutch language data (last modified: 2026.12.14).
+# This file: Dutch language data (last modified: 2027.01.01).
 ##/
 
 Local Name: "Nederlands"
 Numerals: "Western"
 
-January: "Januari"
-February: "Februari"
-March: "Maart"
-April: "April"
-May: "Mei"
-June: "Juni"
-July: "Juli"
-August: "Augustus"
-September: "September"
-October: "Oktober"
-November: "November"
-December: "December"
+january: "januari"
+february: "februari"
+march: "maart"
+april: "april"
+may: "mei"
+june: "juni"
+july: "juli"
+august: "augustus"
+september: "september"
+october: "oktober"
+november: "november"
+december: "december"
 
 Preferred Format: "{D} {Month} {YYYY} ({YYYY}.{MM}.{DD})."
